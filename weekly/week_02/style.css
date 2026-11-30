@@ -1,0 +1,13 @@
+img {
+    max-height: 250px;
+}
+body {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: black;
+    color: rgb(217, 213, 209);
+    
+}
+
+a {
+    color: aqua;
+}
